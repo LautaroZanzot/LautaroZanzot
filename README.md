@@ -8,7 +8,7 @@ I am a computer science student with a profound interest in cybersecurity
 ## Objective
 
 
-My passion for cybersecurity started as a child but my journey through computer science studies encouraged me to transition into this field, specifically aiming to join a Secure Operations Center (SOC) as a Tier 1 Analyst.
+My passion for cybersecurity started as a child but my journey through computer science studies encouraged me to transition into this field, actually working in a Secure Operations Center (SOC) as a Tier 1 Analyst.
 
 ## Skill
 
