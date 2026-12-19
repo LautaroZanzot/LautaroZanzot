@@ -61,13 +61,13 @@ Computer Science student and **Security Operations Center (SOC) Analyst** with h
 | :--- | :--- | :--- |
 | **[SOC Automation Project](https://github.com/LautaroZanzot/SOC-Automation-Project)** | End-to-end automated incident response lab integrating alerting, enrichment, and case management workflows. | Shuffle SOAR, TheHive, Incident Response, Python |
 
-//*(Espacio reservado: agregá acá tu próximo repo de análisis de malware o reglas KQL/SPL en cuanto lo subas)*
+<!-- *(Espacio reservado: agregá acá tu próximo repo de análisis de malware o reglas KQL/SPL en cuanto lo subas)* -->
 
 ---
 
 ## Certifications & Training
 
-- **Blue Team Level 1 (BTL1)** — *Security Blue Team*
+- **Blue Team Level 1 (BTL1)** — [*Security Blue Team*](https://www.credly.com/badges/89c0c323-fb26-4bd9-9374-056758d64219/public_url)
 - **CompTIA Security+** — [Verify on Credly](https://www.credly.com/badges/f7ea8501-4009-4731-8a85-025f5a896173/linked_in_profile)
 - **Google Cybersecurity Professional Certificate** — [Verify on Credly](https://www.credly.com/badges/cc03ea97-c00e-4f5e-8c91-d5730df14698/public_url)
 - **EducaciónIT Cybersecurity Courses** — [View Certificates](https://drive.google.com/drive/folders/17EjrLDwjfk-mEe97oS7yAIWkM1wlJl77?usp=sharing)
