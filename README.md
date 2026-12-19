@@ -61,7 +61,7 @@ Computer Science student and **Security Operations Center (SOC) Analyst** with h
 | :--- | :--- | :--- |
 | **[SOC Automation Project](https://github.com/LautaroZanzot/SOC-Automation-Project)** | End-to-end automated incident response lab integrating alerting, enrichment, and case management workflows. | Shuffle SOAR, TheHive, Incident Response, Python |
 
-*(Espacio reservado: agregá acá tu próximo repo de análisis de malware o reglas KQL/SPL en cuanto lo subas)*
+//*(Espacio reservado: agregá acá tu próximo repo de análisis de malware o reglas KQL/SPL en cuanto lo subas)*
 
 ---
 
